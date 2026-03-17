@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'>
+  <rect width='192' height='192' rx='40' fill='#FF6B6B'/>
+  <text x='96' y='100' text-anchor='middle' font-size='72'>🎈</text>
+  <text x='96' y='140' text-anchor='middle' font-family='Arial,sans-serif' font-size='22' font-weight='bold' fill='white'>Kids</text>
+  <text x='96' y='165' text-anchor='middle' font-family='Arial,sans-serif' font-size='18' fill='white'>Events</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "kids-events-finder",
+  "version": "1.0.0",
+  "description": "Find children's events (age 2-5) near Manchester",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}

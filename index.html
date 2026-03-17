@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FF6B6B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="Find children's events age 2-5 near Manchester">
+  <title>Kids Events Finder</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/images/icon-192.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-left">
+      <span class="header-icon">🎈</span>
+      <h1>Kids Events</h1>
+    </div>
+    <div class="header-right">
+      <button class="btn-icon" id="btnRefresh" title="Refresh">&#8635;</button>
+      <button class="btn-icon" id="btnSettings" title="Settings">&#9881;</button>
+    </div>
+  </header>
+
+  <!-- STATUS BAR -->
+  <div class="status-bar" id="statusBar">
+    <span id="statusText">Configure API keys in Settings to get started</span>
+  </div>
+
+  <!-- TILE GRID -->
+  <main class="tile-grid" id="tileGrid"></main>
+
+  <!-- LOADING -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-card">
+      <div class="spinner"></div>
+      <p>Finding events near you...</p>
+    </div>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div class="modal-overlay" id="settingsModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>Settings</h2>
+        <button class="btn-close" id="btnCloseSettings">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="form-label">Ticketmaster API Key</label>
+          <p class="form-hint">Get free key at <a href="https://developer.ticketmaster.com/" target="_blank" rel="noopener">developer.ticketmaster.com</a></p>
+          <input type="text" class="form-input" id="inputTmKey" placeholder="Enter key...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Skiddle API Key</label>
+          <p class="form-hint">Get free key at <a href="https://www.skiddle.com/api/" target="_blank" rel="noopener">skiddle.com/api</a></p>
+          <input type="text" class="form-input" id="inputSkKey" placeholder="Enter key...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">OpenRouteService API Key</label>
+          <p class="form-hint">Get free key at <a href="https://openrouteservice.org/dev/#/signup" target="_blank" rel="noopener">openrouteservice.org</a></p>
+          <input type="text" class="form-input" id="inputOrsKey" placeholder="Enter key...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Search Radius: <span id="radiusValue">60</span> miles</label>
+          <input type="range" class="form-range" id="inputRadius" min="10" max="120" value="60">
+        </div>
+        <button class="btn btn-primary btn-block" id="btnSaveSettings">Save & Refresh</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPANDED CARD OVERLAY -->
+  <div class="card-overlay" id="cardOverlay">
+    <div class="card-expanded" id="cardExpanded"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/js/settings.js"></script>
+  <script src="/js/ticketmaster.js"></script>
+  <script src="/js/skiddle.js"></script>
+  <script src="/js/events.js"></script>
+  <script src="/js/distance.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
